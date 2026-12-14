@@ -47,6 +47,6 @@ fi
 EOF
 
 # Refresh .bashrc for root
-source ~/.bashrc
+source /root/.bashrc
 
 
