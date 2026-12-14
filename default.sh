@@ -58,18 +58,13 @@ fi
 cat <<'EOF' | tee -a /root/.bashrc /home/$username/.bashrc > /dev/null
 
 #--CUSTOM--
-
-EOF
-cat <<'EOF' | tee -a /root/.bashrc /home/$username/.bashrc > /dev/null
-
-# Add Colors
+#--COLORS--
 PS1='\[\033[1;36m\]\u\[\033[1;31m\]@\[\033[1;32m\]\h:\[\033[1;35m\]\w\[\033[1;31m\]\$\[\033[0m\] '
 
-EOF
-cat <<'EOF' | tee -a /root/.bashrc /home/$username/.bashrc > /dev/null
-
 #--FASTFETCH--
-if grep -qi '^ID=debian' /etc/os-release; then
+if grep -qi '^ID=proxmox' /etc/os-release; then
+    fastfetch --logo-color-2 yellow
+elif grep -qi '^ID=debian' /etc/os-release; then
     fastfetch --logo-color-2 red
 else
     fastfetch
