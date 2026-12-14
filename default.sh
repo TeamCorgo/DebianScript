@@ -64,7 +64,7 @@ PS1='\[\033[1;36m\]\u\[\033[1;31m\]@\[\033[1;32m\]\h:\[\033[1;35m\]\w\[\033[1;31
 #--FASTFETCH--
 if [ -x /usr/bin/pveversion ]; then
     # Proxmox VE
-    fastfetch --logo-color-2 yellow
+    fastfetch --logo proxmox
 elif [ -x /usr/sbin/proxmox-backup-manager ]; then
     # Proxmox Backup Server
     fastfetch --logo proxmox --logo-color-2 cyan
